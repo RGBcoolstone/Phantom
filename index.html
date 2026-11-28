@@ -1,8 +1,26 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b12"><meta name="description" content="PROJECT PHANTOM — fictional cybersecurity diagnostic experience."><title>PROJECT PHANTOM // SYSTEM DIAGNOSTICS</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
-<body><div class="scanlines" aria-hidden="true"></div><main class="shell"><header class="topbar"><a class="brand" href="#"><span class="brand-mark">P</span><span>PHANTOM<span class="muted">.SYS</span></span></a><div class="top-status"><span class="pulse"></span> SIMULATION ENVIRONMENT</div></header>
-<section class="hero"><p class="eyebrow">SECURITY OPERATIONS // NODE 07</p><h1>PROJECT <span>PHANTOM</span></h1><p class="subtitle">Advanced system diagnostic interface</p><div class="notice"><span>!</span> SIMULATED EXPERIENCE — no device access or data collection occurs.</div></section>
-<section class="dashboard"><div class="panel panel-main"><div class="panel-heading"><span>DIAGNOSTIC SEQUENCE</span><span id="runState" class="state idle">STANDBY</span></div><div class="ring-wrap"><div class="ring" id="progressRing"><div class="ring-inner"><strong id="percent">00</strong><span>% COMPLETE</span></div></div></div><div class="progress-track"><div id="progressBar"></div></div><p id="statusText" class="status-text">Awaiting operator authorization...</p><div class="actions"><button id="startBtn" class="primary">INITIALIZE SCAN <span>→</span></button><button id="replayBtn" class="secondary" hidden>RUN AGAIN</button></div></div>
-<div class="panel panel-log"><div class="panel-heading"><span>LIVE EVENT STREAM</span><span class="live-dot">● LIVE</span></div><div id="terminal" class="terminal" aria-live="polite"><p class="dim">[SYS] Phantom diagnostic shell loaded.</p><p class="dim">[SYS] Waiting for simulation start...</p></div><div class="terminal-footer"><span>SESSION <b id="sessionId">----</b></span><span id="clock">--:--:--</span></div></div></section>
-<section id="reveal" class="reveal" hidden><div class="reveal-icon">✓</div><p class="eyebrow">SIMULATION COMPLETE</p><h2>YOU'VE BEEN <span>PHANTOM'D.</span></h2><p>This was a harmless visual prank. Nothing was accessed, scanned, uploaded, or changed on your device.</p><p class="small-print">PROJECT PHANTOM is a fictional interface created for entertainment.</p></section>
-<footer><span>PROJECT PHANTOM <span class="muted">© 2026</span></span><span>FICTIONAL CYBERSECURITY SIMULATION</span></footer></main></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b10"><meta name="description" content="PROJECT PHANTOM — a fictional phone security simulation.">
+<title>PHANTOM // Device Security</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<div class="ambient"></div><main class="app">
+<header class="header"><div class="logo"><span class="logo-icon">P</span><span>PHANTOM<span class="muted"> / DEVICE SECURITY</span></span></div><span class="demo-tag"><i></i> SIMULATION</span></header>
+<section class="intro"><div class="eyebrow">MOBILE SECURITY CONSOLE <span>•</span> SESSION 07</div><h1>Device security<br><em>review</em></h1><p>A cinematic, fictional device-status experience.</p></section>
+<section class="device-card">
+<div class="device-top"><div class="device-name"><div class="device-icon">▣</div><div><strong>ANDROID DEVICE</strong><small>DEMO UNIT · PHANTOM-07</small></div></div><span class="status-pill" id="deviceStatus">STANDBY</span></div>
+<div class="device-grid"><div class="metric"><small>SECURITY STATUS</small><strong id="securityStatus">Not checked</strong></div><div class="metric"><small>SIMULATED ALERTS</small><strong id="alertCount">—</strong></div><div class="metric"><small>SESSION CHECK</small><strong id="sessionCheck">Pending</strong></div></div>
+<div class="scan-area"><div class="scan-heading"><span>SECURITY REVIEW</span><strong id="percent">0%</strong></div><div class="track"><div id="progress"></div></div><p id="statusText">Ready to begin the fictional review.</p></div>
+<div class="actions"><button id="start" class="primary">START DEVICE REVIEW <span>↗</span></button><button id="again" class="secondary" hidden>REPLAY</button></div>
+</section>
+<section class="activity">
+<div class="section-head"><div><span class="eyebrow">ACTIVITY FEED</span><h2>Recent events</h2></div><span class="feed-live"><i></i> LIVE FEED</span></div>
+<div id="events" class="events"><div class="empty"><span>◷</span><p>No activity yet</p><small>Start the review to view fictional events.</small></div></div>
+</section>
+<div class="disclaimer"><strong>DEMO MODE</strong><span>This page is a fictional prank simulation. It does not inspect your phone, access accounts or files, collect data, or change device settings.</span></div>
+<section id="reveal" class="reveal" hidden><div class="check">✓</div><div class="eyebrow">REVIEW FINISHED</div><h2>YOU'VE BEEN PHANTOM'D.</h2><p>It was a visual prank. Nothing on your device was accessed or changed.</p><button id="close" class="secondary">GOT IT</button></section>
+<footer><span>PHANTOM DEVICE SECURITY</span><span>FICTIONAL EXPERIENCE · 2026</span></footer>
+</main>
+</body></html>
